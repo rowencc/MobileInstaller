@@ -1,4 +1,4 @@
-# 手机包安装器 MobileInstaller
+# 手机软件包安装器 MobileInstaller
 
 面向 macOS 的本地手机软件包安装工具。自动识别连接的手机设备（HarmonyOS / Android / iOS），提供拖拽式安装包载入入口，完成包类型与结构校验后点亮安装按钮，一键执行安装并以弹窗反馈结果。
 
