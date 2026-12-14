@@ -7,6 +7,22 @@
 - 不使用 App Sandbox（需调用内置 CLI 并访问任意路径的安装包）
 - **安装即用**：`hdc` 与 `adb` 随应用包内置，iOS 走系统 `MobileDevice.framework`；全新 macOS 无需安装 Xcode、DevEco Studio、Android SDK 即可使用全部安装功能
 
+## 界面预览
+
+截图取自真实运行状态：已连接一台 HarmonyOS 设备，载入 `entry-default-signed.hap` 并完成包校验。
+
+主界面：顶部工具链状态条、左侧设备栏、主区拖拽入口与日志控制台、底部安装栏。
+
+![主界面](docs/screenshots/01-main-window.png)
+
+载入安装包后逐项校验通过，安装按钮点亮：
+
+![安装包校验结果](docs/screenshots/02-package-validated.png)
+
+| 设置窗口：工具链路径与覆盖安装 | 深色模式 |
+| --- | --- |
+| ![设置窗口](docs/screenshots/03-settings.png) | ![深色模式](docs/screenshots/04-main-window-dark.png) |
+
 ## 特性
 
 | 能力 | 说明 |
@@ -23,8 +39,8 @@
 ### 从源码构建
 
 ```bash
-git clone git@github.com:rowencc/phone-install-tool.git
-cd phone-install-tool
+git clone git@github.com:rowencc/MobileInstaller.git
+cd MobileInstaller
 bash build.sh          # release 构建
 open "dist/手机包安装器.app"
 ```
@@ -123,7 +139,7 @@ HAP 的 `minAPIVersion` 存在两种写法：平台编码值（如 `50004016`，
 ## 二、目录结构
 
 ```
-phone-install-tool/
+MobileInstaller/
 ├── Package.swift                       # SwiftPM 清单（macOS 14+，Swift 6 语言模式）
 ├── build.sh                            # 编译 + 组装 .app + 内置工具链 + ad-hoc 签名
 ├── README.md
